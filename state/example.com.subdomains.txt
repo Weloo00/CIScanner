@@ -95,7 +95,6 @@
 1131397.example.com
 113326.example.com
 11552.example.com
-11553.example.com
 116704.example.com
 11ec.example.com
 12.example.com
@@ -114,15 +113,17 @@
 12345.example.com
 12345.test011.example.com
 123456.example.com
+1234intesa.example.com
 123803.example.com
 124644.example.com
+126080.example.com
 126125.example.com
 12625.example.com
 126415.example.com
 1270011721.example.com
 128172.example.com
 128623.example.com
-128628.example.com
+129.152.static.example.com
 129.unused.example.com
 12asf8fsegl127.0.0.1.example.com
 13.example.com
@@ -146,6 +147,7 @@
 134-119-213-251.example.com
 134-119-218-226.example.com
 134-119-221-159.example.com
+134.34.static.example.com
 134.unused.example.com
 134111111111111116.example.com
 134330.example.com
@@ -167,6 +169,7 @@
 138429.example.com
 138544.example.com
 138550.example.com
+13885.example.com
 139.180.141.53.example.com
 139.unused.example.com
 139418.example.com
@@ -187,7 +190,6 @@
 142.unused.example.com
 143.unused.example.com
 143214.example.com
-143214e.example.com
 143219.example.com
 143536.example.com
 143541.example.com
@@ -201,10 +203,10 @@
 145849.example.com
 145970.example.com
 146-0-231-246.example.com
-146.static.example.com
 146.unused.example.com
 146123.example.com
 146128.example.com
+146128w.example.com
 146245.example.com
 146554.example.com
 14689.example.com
@@ -255,6 +257,7 @@
 147-255-227-134.w.example.com
 147-255-227-135.w.example.com
 147-255-227-136.w.example.com
+147-255-227-136c.w.example.com
 147-255-227-137.w.example.com
 147-255-227-138.w.example.com
 147-255-227-139.w.example.com
@@ -482,6 +485,7 @@
 148-72-169-224.example.com
 148.unused.example.com
 14815.example.com
+148419.example.com
 148632.example.com
 149.unused.example.com
 149274.example.com
@@ -497,7 +501,6 @@
 15056.example.com
 15079.example.com
 151-106-16-149.example.com
-151-106-17-2.example.com
 151-106-52-106.example.com
 151-106-9-3.example.com
 151.unused.example.com
@@ -596,7 +599,6 @@
 162389.example.com
 162394.example.com
 162720.example.com
-163.example.com
 163.unused.example.com
 163081.example.com
 163098.example.com
@@ -633,6 +635,7 @@
 1677777.example.com
 168.unused.example.com
 16818.example.com
+168250.example.com
 1684168198.example.com
 16866.example.com
 168875.luxhost.cc.example.com
@@ -1183,7 +1186,6 @@
 1specific.example.com
 2.clien.t.example.com
 2.example.com
-20.colo.example.com
 20.example.com
 200757.example.com
 200867.example.com
@@ -1193,6 +1195,7 @@
 202432.example.com
 20361.example.com
 20366.example.com
+20390.example.com
 207-38-90-102.example.com
 207-38-90-105.example.com
 207-38-90-141.example.com
@@ -1234,7 +1237,6 @@
 222.unused.example.com
 2222.example.com
 222222222219.example.com
-222222222222.example.com
 22374.example.com
 224.unused.example.com
 22458.example.com
@@ -1280,6 +1282,7 @@
 250.unused.example.com
 251.unused.example.com
 252.unused.example.com
+2529.example.com
 253.unused.example.com
 254.unused.example.com
 25714.example.com
@@ -1288,7 +1291,6 @@
 26----feb----rrdd.example.com
 26.example.com
 26037.example.com
-26496.example.com
 26595.example.com
 26650.example.com
 26994.example.com
@@ -1343,7 +1345,6 @@
 30526.example.com
 30563.example.com
 30731.example.com
-3079.example.com
 30906.example.com
 30989.example.com
 30995.example.com
@@ -1444,6 +1445,7 @@
 38ef.example.com
 39.example.com
 39.unused.example.com
+39439.example.com
 39894.example.com
 39906.example.com
 3cx.example.com
@@ -1454,7 +1456,6 @@
 4.example.com
 40.example.com
 40074.example.com
-40620.example.com
 4078.example.com
 40844.example.com
 4090.example.com
@@ -1898,6 +1899,7 @@
 483908.example.com
 4857squidsbased.example.com
 489598.example.com
+489598m.example.com
 4899.example.com
 49.example.com
 49.unused.example.com
@@ -1966,6 +1968,7 @@
 6070.example.com
 61.example.com
 61.unused.example.com
+610d3305e0940e00018742ae.example.com
 61170.example.com
 61c5.example.com
 61e4.example.com
@@ -1982,6 +1985,7 @@
 67.example.com
 68.example.com
 6841.example.com
+6880.example.com
 69-48-133-96.colo.example.com
 69-48-133-97.colo.example.com
 69-48-134-96.colo.example.com
@@ -1994,7 +1998,3 @@
 69.48.129.133.static.example.com
 69.48.129.134.static.example.com
 69.48.129.135.static.example.com
-69.48.129.136.static.example.com
-69.48.129.137.static.example.com
-69.48.129.138.static.example.com
-69.48.129.139.static.example.com

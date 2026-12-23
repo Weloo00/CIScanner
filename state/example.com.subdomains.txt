@@ -139,11 +139,15 @@
 133778.example.com
 134-119-189-91.example.com
 134-119-190-222.example.com
+134-119-193-82.example.com
+134-119-205-18.example.com
 134-119-207-107.example.com
 134-119-207-210.example.com
 134-119-213-251.example.com
 134-119-218-226.example.com
 134-119-221-159.example.com
+134.150.static.example.com
+134.41.static.example.com
 134.unused.example.com
 134111111111111116.example.com
 134330.example.com
@@ -494,6 +498,7 @@
 15079.example.com
 151-106-16-149.example.com
 151-106-52-106.example.com
+151-106-57-91.example.com
 151-106-9-3.example.com
 151.unused.example.com
 151277.example.com
@@ -518,6 +523,7 @@
 154298.example.com
 154303.example.com
 154640.example.com
+154640e.example.com
 154659.example.com
 154749.example.com
 154919.example.com
@@ -546,6 +552,7 @@
 156964.example.com
 156969.example.com
 156983.example.com
+157.example.com
 157.unused.example.com
 157019.example.com
 157115.example.com
@@ -750,6 +757,7 @@
 180656.example.com
 180715.example.com
 180720.example.com
+180720e.example.com
 180765.example.com
 180807.example.com
 180812.example.com
@@ -1178,6 +1186,7 @@
 2.clien.t.example.com
 2.example.com
 20.example.com
+20065.example.com
 200757.example.com
 200867.example.com
 200966.example.com
@@ -1963,6 +1972,7 @@
 63.example.com
 6341.example.com
 64.example.com
+64.static.example.com
 64d3.example.com
 65.example.com
 65656566.example.com
@@ -1988,13 +1998,3 @@
 69.48.129.138.static.example.com
 69.48.129.139.static.example.com
 69.48.129.140.static.example.com
-69.48.129.141.static.example.com
-69.48.129.142.static.example.com
-69.48.129.143.static.example.com
-69.48.129.144.static.example.com
-69.48.129.146.static.example.com
-69.48.129.147.static.example.com
-69.48.129.148.static.example.com
-69.48.129.149.static.example.com
-69.48.129.150.static.example.com
-69.48.129.151.static.example.com

@@ -8,7 +8,6 @@
 001.example.com
 002.example.com
 01.example.com
-010-478-7462671.bbcust.example.com
 012.example.com
 0123.example.com
 0123k.example.com
@@ -109,7 +108,6 @@
 122169.example.com
 12256.example.com
 122651.example.com
-123-nonexistant-dnsjedi-456.example.com
 123.example.com
 12338.example.com
 12345.example.com
@@ -122,7 +120,6 @@
 126415.example.com
 1270011721.example.com
 128172.example.com
-128172g.example.com
 128623.example.com
 129.unused.example.com
 12asf8fsegl127.0.0.1.example.com
@@ -458,7 +455,6 @@
 147-255-227-89.w.example.com
 147-255-227-9.w.example.com
 147-255-227-90.w.example.com
-147-255-227-90g.w.example.com
 147-255-227-91.w.example.com
 147-255-227-92.w.example.com
 147-255-227-93.w.example.com
@@ -498,7 +494,6 @@
 15079.example.com
 151-106-16-149.example.com
 151-106-52-106.example.com
-151-106-52-26.example.com
 151-106-9-3.example.com
 151.unused.example.com
 151277.example.com
@@ -912,7 +907,6 @@
 185.unused.example.com
 185267.example.com
 185277.example.com
-18530.example.com
 185483.example.com
 185493.example.com
 185498.example.com
@@ -1159,10 +1153,8 @@
 196916.example.com
 197449.example.com
 197455.example.com
-197455e.example.com
 197491.example.com
 197497.example.com
-19752.example.com
 197716.example.com
 1985.example.com
 198540.example.com
@@ -1178,7 +1170,6 @@
 199784.example.com
 199813.example.com
 199831.example.com
-1cahcr8b342ac7tpetbhqqq2.example.com
 1d56.example.com
 1eac.example.com
 1f17.example.com
@@ -1228,7 +1219,6 @@
 217.unused.example.com
 218.unused.example.com
 21810.example.com
-219.example.com
 219.unused.example.com
 22.example.com
 220.unused.example.com
@@ -1241,7 +1231,6 @@
 224.unused.example.com
 22458.example.com
 226.example.com
-226563o.example.com
 22794.example.com
 228.example.com
 22cc.example.com
@@ -1293,7 +1282,6 @@
 26037.example.com
 26595.example.com
 26650.example.com
-268.example.com
 26994.example.com
 26c4.example.com
 27.example.com
@@ -1472,9 +1460,7 @@
 44.example.com
 442088.example.com
 44435.example.com
-444444.example.com
 44504.example.com
-446-smtp-exim1.example.com
 45.144.67.164.example.com
 45.76.48.130.example.com
 45.example.com
@@ -1975,7 +1961,6 @@
 62.unused.example.com
 6222.example.com
 63.example.com
-6322ab49487e6f00018c612f.example.com
 6341.example.com
 64.example.com
 64d3.example.com
@@ -1998,3 +1983,18 @@
 69.48.129.133.static.example.com
 69.48.129.134.static.example.com
 69.48.129.135.static.example.com
+69.48.129.136.static.example.com
+69.48.129.137.static.example.com
+69.48.129.138.static.example.com
+69.48.129.139.static.example.com
+69.48.129.140.static.example.com
+69.48.129.141.static.example.com
+69.48.129.142.static.example.com
+69.48.129.143.static.example.com
+69.48.129.144.static.example.com
+69.48.129.146.static.example.com
+69.48.129.147.static.example.com
+69.48.129.148.static.example.com
+69.48.129.149.static.example.com
+69.48.129.150.static.example.com
+69.48.129.151.static.example.com

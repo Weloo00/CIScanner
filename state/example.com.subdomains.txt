@@ -24,6 +24,7 @@
 04c5.example.com
 05----apr----rrdd.example.com
 05.example.com
+052.example.com
 05ef.example.com
 06----apr----rrdd.example.com
 06.example.com
@@ -55,7 +56,6 @@
 100.example.com
 100k.example.com
 100rss.example.com
-101.colo.example.com
 101.example.com
 1010-buster-64-minimal.example.com
 101065.example.com
@@ -91,7 +91,6 @@
 11131.example.com
 111870.example.com
 1118867.example.com
-112.colo.example.com
 11207.example.com
 112900.example.com
 1131397.example.com
@@ -139,17 +138,15 @@
 13333333333333333333337.example.com
 133740.example.com
 133778.example.com
+134-119-186-162.example.com
 134-119-189-91.example.com
 134-119-190-222.example.com
-134-119-191-226.example.com
-134-119-204-10.example.com
 134-119-207-107.example.com
 134-119-207-210.example.com
 134-119-213-251.example.com
 134-119-218-226.example.com
 134-119-221-159.example.com
-134-119-223-138.example.com
-134.181.colo.example.com
+134.125.colo.example.com
 134.unused.example.com
 134111111111111116.example.com
 134330.example.com
@@ -347,6 +344,7 @@
 147-255-227-215.w.example.com
 147-255-227-216.w.example.com
 147-255-227-217.w.example.com
+147-255-227-217u.w.example.com
 147-255-227-218.w.example.com
 147-255-227-219.w.example.com
 147-255-227-22.w.example.com
@@ -499,7 +497,7 @@
 15056.example.com
 15079.example.com
 151-106-16-149.example.com
-151-106-24-18.example.com
+151-106-17-2.example.com
 151-106-52-106.example.com
 151-106-9-3.example.com
 151.unused.example.com
@@ -598,6 +596,7 @@
 162389.example.com
 162394.example.com
 162720.example.com
+163.colo.example.com
 163.unused.example.com
 163081.example.com
 163098.example.com
@@ -634,6 +633,7 @@
 1677777.example.com
 168.unused.example.com
 16818.example.com
+168196.example.com
 1684168198.example.com
 16866.example.com
 168875.luxhost.cc.example.com
@@ -642,7 +642,6 @@
 169174.example.com
 169287.example.com
 169292.example.com
-169292e.example.com
 169334.example.com
 16937.example.com
 169547.example.com
@@ -701,6 +700,7 @@
 175435.example.com
 175440.example.com
 175454.example.com
+175474.example.com
 175479.example.com
 175489.example.com
 175555.example.com
@@ -1101,7 +1101,6 @@
 19178.example.com
 191872.example.com
 191878.example.com
-191server.example.com
 192003.example.com
 192210.example.com
 192216.example.com
@@ -1163,6 +1162,7 @@
 197449.example.com
 197455.example.com
 197491.example.com
+197491c.example.com
 197497.example.com
 197716.example.com
 1985.example.com
@@ -1176,6 +1176,7 @@
 199617.example.com
 199710.example.com
 199778.example.com
+199778g.example.com
 199784.example.com
 199813.example.com
 199831.example.com
@@ -1202,6 +1203,7 @@
 207-38-90-226.example.com
 207-38-90-99.example.com
 207.unused.example.com
+20705.example.com
 20735.example.com
 208.unused.example.com
 209.unused.example.com
@@ -1460,7 +1462,6 @@
 42.example.com
 42351.example.com
 4249259-cc22869.example.com
-4257.example.com
 43.example.com
 43434353.example.com
 43635.example.com
@@ -1973,7 +1974,6 @@
 63.example.com
 6341.example.com
 64.example.com
-64cd24a286643100f105b966.example.com
 64d3.example.com
 65.example.com
 65656566.example.com
